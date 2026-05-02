@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+uvicorn.out
+uvicorn.err
+.DS_Store
+.idea/
+.vscode/
+_diag*.py
